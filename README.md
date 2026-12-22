@@ -6,7 +6,7 @@
 
 ## O que é
 
-O Vale nos Dois Casos é um kit gratuito para quem ouviu uma previsão assustadora sobre 2027 e não sabe o que fazer. Você lista as ideias, dá notas de 0 a 3 e diz se dá para desfazer cada uma. O programa separa o que fazer agora, o que planejar, o que pode esperar um sinal e o que é só medo. O kit traz também quatro afirmações conferidas na fonte. Ele não prevê o futuro e não indica investimento.
+O Vale nos Dois Casos é um kit gratuito para quem ouviu uma previsão assustadora sobre 2027 e não sabe o que fazer. Você lista as ideias, dá notas de 0 a 3 e diz se dá para desfazer cada uma. O programa separa em cinco grupos: o que fazer agora, o que planejar, o que pode esperar um sinal, o que é só medo e o que sai da lista. O kit traz também quatro afirmações conferidas na fonte. Ele não prevê o futuro e não indica investimento.
 
 ## 📖 Guia de uso
 
@@ -22,7 +22,7 @@ Abra o Claude Code ou o Codex e cole:
 Leia o repositório https://github.com/inematds/vale-nos-dois-casos (o README, o FONTES.md e o dois_casos.py). Me explique em linguagem simples como ele separa as ideias. Não instale nem mude nada antes do meu sim. Depois me pergunte qual previsão me preocupa e ajude a separar o que nela é fato, relato ou opinião, sempre com a fonte e a data; se não achar fonte, diga que não achou. Então me pergunte o que estou pensando em fazer e, para cada ideia, peça as notas de 0 a 3: quanto ajuda se acontecer, quanto ajuda se não acontecer, quanto custa; e se dá para desfazer. Não dê a nota por mim. Rode o programa e me mostre os grupos. Não indique investimento nem me assuste.
 ```
 
-**Quer só entender, sem instalar?** Leia o [guia](https://inematds.github.io/vale-nos-dois-casos/guia/).
+**Não tem o Claude Code nem o Codex?** Eles podem exigir assinatura. O [guia](https://inematds.github.io/vale-nos-dois-casos/guia/) tem uma ficha para testar as suas ideias na própria página, grátis e sem instalar nada.
 **Onde baixar?** Não há instalador. O repositório é https://github.com/inematds/vale-nos-dois-casos.
 
 ---
@@ -37,7 +37,7 @@ cd vale-nos-dois-casos
 python3 -m unittest discover -s tests
 ```
 
-Os 6 testes têm de terminar em `OK`.
+Os 7 testes têm de terminar em `OK`.
 
 ### Comandos
 
@@ -54,15 +54,15 @@ Saída 0: grupos prontos. Saída 2: arquivo com erro, com a explicação.
 | Arquivo | O que tem |
 |---|---|
 | `dois_casos.py` | o programa |
-| `exemplos/acoes.json` | 10 ideias com notas nossas |
+| `exemplos/acoes.json` | 11 ideias com notas nossas |
 | `FONTES.md` | as 4 afirmações conferidas, com link e data |
-| `tests/test_dois_casos.py` | 6 testes |
+| `tests/test_dois_casos.py` | 7 testes |
 
 ### Como ele decide
 
-- `se_nao_acontece` maior que 0 e `custo` até 1: faça agora. Custo 2 ou 3: planeje.
-- `se_nao_acontece` igual a 0: espere o sinal, se der para desfazer e o custo for até 2. Senão, não faça por medo.
-- As duas notas de ajuda iguais a 0: tire da lista.
+- `se_acontece` igual a 0: tire da lista. Não serve de preparo; se for bom por outro motivo, decida à parte.
+- As duas ajudas maiores que 0 e `custo` até 1: faça agora. Custo 2 ou 3: planeje.
+- Só ajuda se acontecer: espere o sinal, se der para desfazer e o custo for até 2. Senão, não faça por medo.
 - Dentro do grupo, a ordem é a soma das ajudas menos o custo.
 
 ## O processo, do início ao fim

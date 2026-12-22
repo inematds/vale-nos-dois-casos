@@ -13,7 +13,7 @@ GRUPOS = {
     "planeje": "Planeje: ajuda nos dois casos, mas custa mais",
     "espere-o-sinal": "Espere o sinal: só ajuda se acontecer, e dá para fazer depois",
     "nao-faca": "Não faça por medo: só ajuda se acontecer, custa caro ou não tem volta",
-    "tire-da-lista": "Tire da lista: não ajuda nem se acontecer",
+    "tire-da-lista": "Tire da lista: não ajuda nem se a previsão acontecer",
 }
 
 
@@ -29,10 +29,10 @@ def validar(a, i):
 
 
 def grupo(a):
+    if a["se_acontece"] == 0:  # não serve de preparo; se for bom por outro motivo, decida à parte
+        return "tire-da-lista"
     if a["se_nao_acontece"] > 0:
         return "faca-agora" if a["custo"] <= 1 else "planeje"
-    if a["se_acontece"] == 0:
-        return "tire-da-lista"
     return "espere-o-sinal" if a["da_para_desfazer"] and a["custo"] <= 2 else "nao-faca"
 
 

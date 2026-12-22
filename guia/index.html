@@ -289,6 +289,8 @@
 .vt{list-style:none;margin:0;padding:0 0 0 16px;border-left:3px solid var(--fill);display:grid;gap:12px;font:600 .9rem Inter,sans-serif}.vt b{display:block;font:700 .8rem Sora,sans-serif;color:var(--mut)}
 .vs{display:grid;gap:10px;justify-items:center;font:600 .9rem Inter,sans-serif;text-align:center}.vs .s{width:100%;border-radius:999px;border:1px solid var(--line);padding:9px 12px}.vs .s.v{border-color:var(--fill);background:var(--card)}
 .vn{display:grid;gap:8px;font:600 .9rem Inter,sans-serif}.vn div{display:grid;grid-template-columns:1fr auto;gap:8px;border-bottom:1px dashed var(--dash);padding:7px 2px}
+.vx{list-style:none;margin:0;padding:0;display:grid;gap:10px;font:600 .9rem Inter,sans-serif}.vx li{padding:9px 12px;border-left:3px solid var(--line)}.vx .fora{border-color:var(--fill);text-decoration:line-through}
+.ficha{display:grid;gap:14px}.ficha label{display:grid;gap:6px;font:600 .95rem Inter,sans-serif}.ficha select{font:500 1rem Inter,sans-serif;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;width:100%}.ficha .res{border-left:3px solid var(--fill);padding:10px 14px;margin:4px 0 0}
 </style>
 </head>
 <body>
@@ -300,7 +302,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">Os 4 grupos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">Os 5 grupos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
@@ -315,8 +317,8 @@
 <figure class="f2"><img alt="Banner do kit Vale nos Dois Casos: o que fazer sem pânico" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="#comecar">Copiar o pedido e começar</a>
-<a class="btn ghost" href="#jeitos">Ver os 4 grupos</a>
+<a class="btn" href="#ficha">Testar uma ideia agora</a>
+<a class="btn ghost" href="#jeitos">Ver os 5 grupos</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis. Você dá notas de 0 a 3 para cada ideia.</span></li>
@@ -331,12 +333,13 @@
 
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">Em uma frase</p>
-<p class="frase"><strong>Diante de uma previsão assustadora, você faz só o que vale a pena mesmo se nada acontecer.</strong> O kit gratuito separa as suas ideias em quatro grupos:</p>
+<p class="frase"><strong>Diante de uma previsão assustadora, você faz só o que vale a pena mesmo se nada acontecer.</strong> O kit gratuito separa as suas ideias em cinco grupos:</p>
 <ul class="tres-j">
 <li>faça agora: ajuda nos dois casos e custa pouco;</li>
 <li>planeje: ajuda nos dois casos, mas custa mais;</li>
 <li>espere o sinal: só ajuda se acontecer, e dá para fazer depois;</li>
-<li>não faça por medo: custa caro ou não tem volta.</li>
+<li>não faça por medo: só ajuda se acontecer, e custa caro ou não tem volta;</li>
+<li>tire da lista: não ajuda nem se acontecer.</li>
 </ul>
 <p class="mut">As notas são suas. O kit garante que todas as ideias passem pela mesma régua.</p>
 <h2 style="margin-top:44px">O que quer dizer “vale nos dois casos”</h2>
@@ -351,15 +354,15 @@
 <article class="pub"><img alt="Mulher na cozinha de casa" class="quem-img" height="507" loading="lazy" src="assets/quem-familia.jpg" width="760"/>
 <h3>Você cuida da casa</h3>
 <p>Ouviu que banco, luz e internet podem cair. Quer uma lista curta, que caiba na semana.</p>
-<p class="usa">Usa: o grupo Faça agora</p></article>
+<p class="usa">Veja: o grupo Faça agora</p></article>
 <article class="pub"><img alt="Homem na sala de casa com o celular" class="quem-img" height="507" loading="lazy" src="assets/quem-alertas.jpg" width="760"/>
 <h3>Você recebe alerta todo dia</h3>
 <p>Cada vídeo traz um fim do mundo diferente. Você quer parar de reagir a todos.</p>
-<p class="usa">Usa: os sinais e o Tire da lista</p></article>
+<p class="usa">Veja: quando agir e o que tirar da lista</p></article>
 <article class="pub"><img alt="Mulher na varanda de casa" class="quem-img" height="507" loading="lazy" src="assets/quem-pais.jpg" width="760"/>
 <h3>Você precisa acalmar alguém</h3>
 <p>Um parente quer sacar tudo ou comprar um gerador. Você quer conversar com uma régua, sem briga.</p>
-<p class="usa">Usa: os 4 grupos</p></article>
+<p class="usa">Veja: os 5 grupos</p></article>
 </div>
 </div></section>
 
@@ -368,7 +371,7 @@
 <hr class="risco"/>
 <p class="kicker">Como funciona</p>
 <h2>Do susto à lista, em 4 passos</h2>
-<p class="sub">Dá para fazer numa conversa de meia hora com a família.</p>
+<p class="sub">Cabe numa conversa com a família. Comece com três ideias.</p>
 <div class="passos">
 <article class="passo">
 <header><span class="n">1</span><h3>Você escreve a previsão</h3></header>
@@ -394,7 +397,7 @@
 </div></section>
 
 <section id="jeitos"><div class="wrap">
-<p class="kicker">Os 4 grupos</p>
+<p class="kicker">Os 5 grupos</p>
 <h2>Onde cada ideia cai, e por quê</h2>
 <p class="sub">Os exemplos vêm do arquivo do kit. As notas são nossas; troque pelas suas.</p>
 <div class="jeitos-l">
@@ -410,7 +413,7 @@
 </div>
 </article>
 <article class="jeito-l">
-<div class="scan" data-cena="3"><div class="ctl"><span>Reserva de emergência</span><button data-btn="" type="button">Pausar</button></div><ol class="vt"><li data-at="1"><b>Mês 1</b>separar um valor pequeno</li><li data-at="2"><b>Mês 3</b>uma conta de luz e mercado</li><li data-at="3"><b>Mês 12</b>um mês de despesas</li></ol></div>
+<div class="scan" data-cena="3"><div class="ctl"><span>Reserva: um exemplo de datas</span><button data-btn="" type="button">Pausar</button></div><ol class="vt"><li data-at="1"><b>Mês 1</b>separar um valor pequeno</li><li data-at="2"><b>Mês 3</b>uma conta de luz e mercado</li><li data-at="3"><b>Mês 12</b>um mês de despesas</li></ol></div>
 <div class="jl-txt">
 <p class="num">Grupo 2</p>
 <h3>Planeje</h3>
@@ -437,24 +440,50 @@
 <p class="num">Grupo 4</p>
 <h3>Não faça por medo</h3>
 <p class="bom">Custa caro ou não tem volta, e só serve a um dos futuros.</p>
-<p>Sacar todo o dinheiro põe a sua reserva em risco de roubo e perda. O governo do Canadá, que alertou as famílias neste mês, falou em uma quantia pequena.</p>
-<p class="analogia">O que fazer: procure a versão pequena da mesma ideia. Um pouco de dinheiro trocado cai no grupo 1.</p>
+<p>Sacar todo o dinheiro põe a sua reserva em risco de roubo e perda. A <a href="https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/emergency-kits/get-kit.html" target="_blank" rel="noopener">lista oficial do Canadá</a> fala em notas pequenas e moedas, não em sacar tudo.</p>
+<p class="analogia">O que fazer: procure a versão pequena da mesma ideia. Uma quantia pequena em dinheiro trocado (ajudas 2 e 1, custo 1) cai no grupo 1.</p>
 <ul class="chips"><li>caro ou sem volta</li><li>procure a versão pequena</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="3"><div class="ctl"><span>Repassar todo alerta</span><button data-btn="" type="button">Pausar</button></div><ul class="vx"><li data-at="1">Ajuda se acontecer: 0</li><li data-at="2">Ajuda se não acontecer: 0</li><li class="fora" data-at="3">Fora da lista</li></ul></div>
+<div class="jl-txt">
+<p class="num">Grupo 5</p>
+<h3>Tire da lista</h3>
+<p class="bom">Não ajuda nem se a previsão acontecer.</p>
+<p>Repassar todo alerta que chega no grupo não protege ninguém. Se uma ideia é boa por outro motivo, decida sobre ela em separado.</p>
+<p class="analogia">O que fazer: risque e use o tempo no grupo 1.</p>
+<ul class="chips"><li>não é preparo</li><li>menos coisa para pensar</li></ul>
 </div>
 </article>
 </div>
 <div class="tabela-wrap">
 <table class="tabela">
-<thead><tr><th></th><th>Faça agora</th><th>Planeje</th><th>Espere o sinal</th><th>Não faça por medo</th></tr></thead>
+<thead><tr><th></th><th>Faça agora</th><th>Planeje</th><th>Espere o sinal</th><th>Não faça por medo</th><th>Tire da lista</th></tr></thead>
 <tbody>
-<tr><th>Ajuda se não acontecer?</th><td>sim</td><td>sim</td><td>não</td><td>não</td></tr>
-<tr><th>Custo</th><td>0 ou 1</td><td>2 ou 3</td><td>até 2</td><td>3, ou não tem volta</td></tr>
-<tr><th>Exemplo</th><td>segunda forma de pagar</td><td>reserva de emergência</td><td>mala pronta</td><td>sacar tudo, comprar gerador</td></tr>
-<tr><th>Próximo passo</th><td>terminar hoje</td><td>pôr data</td><td>escrever o sinal</td><td>achar a versão pequena</td></tr>
+<tr><th>Ajuda se acontecer?</th><td>sim</td><td>sim</td><td>sim</td><td>sim</td><td>não</td></tr>
+<tr><th>Ajuda se não acontecer?</th><td>sim</td><td>sim</td><td>não</td><td>não</td><td>tanto faz</td></tr>
+<tr><th>Custo</th><td>0 ou 1</td><td>2 ou 3</td><td>até 2</td><td>3, ou não tem volta</td><td>tanto faz</td></tr>
+<tr><th>Exemplo</th><td>segunda forma de pagar</td><td>reserva de emergência</td><td>mala pronta</td><td>sacar tudo, comprar gerador</td><td>repassar todo alerta</td></tr>
+<tr><th>Próximo passo</th><td>terminar hoje</td><td>pôr data</td><td>escrever o sinal</td><td>achar a versão pequena</td><td>riscar</td></tr>
 </tbody>
 </table>
 </div>
 </div></section>
+
+<section id="ficha"><div class="wrap"><div class="col">
+<p class="kicker">Teste aqui</p>
+<h2>Uma ideia por vez, sem instalar nada</h2>
+<p class="sub">Escolha as notas e veja o grupo na hora. Nada sai do seu aparelho.</p>
+<div class="bloco ficha" id="fichaDc">
+<label>Quanto ajuda se a previsão acontecer?<select data-f="s"><option value="0">0: nada</option><option value="1">1: um pouco</option><option selected value="2">2: bem</option><option value="3">3: muito</option></select></label>
+<label>Quanto ajuda se ela não acontecer?<select data-f="n"><option value="0">0: nada</option><option selected value="1">1: um pouco</option><option value="2">2: bem</option><option value="3">3: muito</option></select></label>
+<label>Quanto custa, em dinheiro ou tempo?<select data-f="c"><option value="0">0: nada</option><option selected value="1">1: cabe na semana</option><option value="2">2: pesa no mês</option><option value="3">3: pesa no ano</option></select></label>
+<label>Dá para desfazer depois?<select data-f="d"><option selected value="1">Sim</option><option value="0">Não</option></select></label>
+<p aria-live="polite" class="res" role="status"><span data-g="faca"><b>Faça agora.</b> Ajuda nos dois casos e custa pouco.</span><span data-g="planeje" hidden><b>Planeje.</b> Ajuda nos dois casos, mas pesa. Ponha uma data.</span><span data-g="espere" hidden><b>Espere o sinal.</b> Só ajuda se acontecer, e dá para fazer depois.</span><span data-g="medo" hidden><b>Não faça por medo.</b> Procure a versão pequena da mesma ideia.</span><span data-g="tire" hidden><b>Tire da lista.</b> Não ajuda nem se a previsão acontecer. Se for bom por outro motivo, decida à parte.</span></p>
+</div>
+<p class="mut">As notas são a sua opinião. A ficha usa a mesma regra do programa do kit.</p>
+</div></div></section>
 
 <section id="importantes"><div class="wrap">
 <p class="kicker">Questões importantes</p>
@@ -486,7 +515,7 @@
 <div class="duas">
 <div class="bloco">
 <h3>O básico coberto</h3>
-<p>Contas protegidas, mais de um jeito de pagar, água e comida para 72 horas, contatos no papel e um ponto de encontro.</p>
+<p>Contas protegidas, mais de um jeito de pagar, água e comida para 72 horas (o prazo da <a href="https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/emergency-kits/get-kit.html" target="_blank" rel="noopener">lista canadense</a>), contatos no papel e um ponto de encontro.</p>
 </div>
 <div class="bloco">
 <h3>Para ir além</h3>
@@ -506,9 +535,9 @@
 <div class="bloco">
 <h3>Você precisa de</h3>
 <ul class="lista sim">
-<li><div><strong>Um computador com Python 3.8 ou mais novo.</strong><span>Python é a linguagem em que o kit foi escrito. No Linux ele costuma já vir; no Mac e no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim.</span></div></li>
-<li><div><strong>O Claude Code ou o Codex, para o jeito mais fácil.</strong><span>São IAs que rodam programas no seu computador e pedem licença antes. O kit também roda sem elas.</span></div></li>
-<li><div><strong>Nada pago.</strong><span>Sem conta, sem internet na hora de rodar. Testado em Linux, com Python 3, em 22/12/2026.</span></div></li>
+<li><div><strong>Para o programa: um computador com Python 3.8 ou mais novo.</strong><span>Python é a linguagem em que o kit foi escrito. No Linux ele costuma já vir; no Mac e no Windows pode ser preciso instalar, e a sua IA faz isso com o seu sim.</span></div></li>
+<li><div><strong>Só para usar com a IA: Claude Code ou Codex.</strong><span>São IAs que rodam programas no seu computador e pedem licença antes. Podem exigir assinatura paga. Sem elas, use a <a href="#ficha">ficha desta página</a>, grátis.</span></div></li>
+<li><div><strong>O kit não custa nada.</strong><span>O programa roda sem conta e sem internet. Testado em Linux, com Python 3, em 22/12/2026.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
@@ -524,7 +553,7 @@
 
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">Na prática</p>
-<h2>Para começar, cole este pedido na sua IA</h2>
+<h2>Já usa uma IA no computador? Cole este pedido nela</h2>
 <ol class="tres">
 <li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
 <li><p>Cole o pedido e conte qual previsão preocupa você.</p></li>
@@ -540,8 +569,8 @@
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Leia <a href="#jeitos">os 4 grupos</a> e faça a lista no papel.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. O repositório é <a href="https://github.com/inematds/vale-nos-dois-casos" target="_blank" rel="noopener">github.com/inematds/vale-nos-dois-casos</a>.</p></div>
+<div class="bloco"><h3>Não usa essas IAs?</h3><p class="mut">Use a <a href="#ficha">ficha</a> ou faça a lista no papel com a tabela.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. A pasta do projeto fica em <a href="https://github.com/inematds/vale-nos-dois-casos" target="_blank" rel="noopener">github.com/inematds/vale-nos-dois-casos</a>.</p></div>
 <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/vale-nos-dois-casos/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/vale-nos-dois-casos/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
@@ -558,8 +587,8 @@
 <h2>Conferido nas fontes e nos testes</h2>
 <div class="numeros">
 <div class="numero"><b>4</b><span>afirmações sobre 2027 conferidas em 22/12/2026, com o link de cada fonte na seção Questões.</span></div>
-<div class="numero"><b>6 de 6</b><span>testes automáticos do kit passando em 22/12/2026, entre eles os limites de cada grupo e nota errada.</span></div>
-<div class="numero"><b>10</b><span>ideias no exemplo do kit. Cinco caem em Faça agora.</span></div>
+<div class="numero"><b>7 de 7</b><span>testes automáticos do kit passando em 22/12/2026, entre eles os limites de cada grupo e nota errada.</span></div>
+<div class="numero"><b>11</b><span>ideias no exemplo do kit. Seis caem em Faça agora.</span></div>
 </div>
 <p class="sub" style="font-size:.93rem">As fontes, com o que cada uma diz, estão no FONTES.md do kit. O exemplo fica em exemplos/acoes.json.</p>
 </div></section>
@@ -569,9 +598,9 @@
 <h2>Perguntas antes de começar</h2>
 <div class="faq">
 <details><summary>Vocês acham que 2027 vai ser um caos?</summary><p>Não sabemos, e desconfiamos de quem diz que sabe. Por isso o kit não depende da resposta.</p></details>
-<details><summary>Preciso programar?</summary><p>Não. Dá para usar com o Claude Code ou o Codex, ou fazer no papel com a tabela acima.</p></details>
-<details><summary>E a ideia que não ajuda em caso nenhum?</summary><p>O programa tem um quinto grupo, Tire da lista. Repassar todo alerta do grupo cai lá.</p></details>
-<details><summary>Quanto dinheiro devo ter em casa?</summary><p>A lista canadense fala em uma quantia pequena, sem valor. Pense em alguns dias de mercado e transporte, e no risco de guardar em casa.</p></details>
+<details><summary>Preciso programar?</summary><p>Não. Use a ficha desta página, a tabela no papel ou peça à sua IA.</p></details>
+<details><summary>E a ideia que não ajuda em caso nenhum?</summary><p>Vai para o grupo 5, Tire da lista. Repassar todo alerta do grupo cai lá.</p></details>
+<details><summary>Quanto dinheiro devo ter em casa?</summary><p>A lista canadense fala em notas pequenas e moedas, sem dizer quanto. Pense em alguns dias de mercado e transporte, e no risco de guardar em casa.</p></details>
 <details><summary>Serve para outras previsões?</summary><p>Sim. Emprego, clima, saúde da empresa: a pergunta é a mesma.</p></details>
 </div>
 </div></div></section>
@@ -579,9 +608,17 @@
 <section class="fecho"><div class="wrap">
 <h2>Qual previsão sobre 2027 mais preocupa a sua família?</h2>
 <p>O kit Vale nos Dois Casos é grátis no inema.club, direto na internet.</p>
-<div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
+<div class="cta"><a class="btn" href="#ficha">Testar uma ideia agora</a></div>
 <p class="tresv"><a href="https://github.com/inematds/vale-nos-dois-casos/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a> · <a href="https://github.com/inematds/vale-nos-dois-casos" target="_blank" rel="noopener">O kit no GitHub</a></p>
 </div></section>
+
+
+<script>
+(function(){var f=document.getElementById('fichaDc');if(!f)return;function v(k){return +f.querySelector('[data-f="'+k+'"]').value}
+function r(){var s=v('s'),n=v('n'),c=v('c'),d=v('d');var g=s===0?'tire':n>0?(c<=1?'faca':'planeje'):(d&&c<=2?'espere':'medo');
+f.querySelectorAll('[data-g]').forEach(function(e){e.hidden=e.getAttribute('data-g')!==g})}
+f.addEventListener('change',r);r()})();
+</script>
 
 </main>
 

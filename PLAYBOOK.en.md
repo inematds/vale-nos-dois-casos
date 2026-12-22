@@ -4,7 +4,7 @@ From an empty folder to a working kit.
 
 ## What you’ll build
 
-A program that uses the same criteria for every preparedness idea and helps you decide which actions are worth taking and which are driven by fear.
+A program that uses the same criteria for every preparedness idea and sorts out what’s worth doing and what’s driven by fear.
 
 ```
 previsão → fonte conferida → ideias com notas → régua única → grupos em ordem
@@ -13,22 +13,22 @@ previsão → fonte conferida → ideias com notas → régua única → grupos 
 ## Before you start
 
 - Python 3.8 or later. Tested on Linux on December 22, 2026.
-- No extra cost. If you use Claude Code or Codex, you can use your existing subscription.
+- Cost: none. If you use Claude Code or Codex, your existing subscription covers it.
 
 ## Final file layout
 
 | File | What it’s for |
 |---|---|
-| `README.md` | Overview and commands |
-| `PLAYBOOK.md` | This manual |
-| `dois_casos.py` | The program |
-| `exemplos/acoes.json` | 10 ideas with our scores |
-| `FONTES.md` | The 4 claims we checked, with a link and date for each |
-| `tests/test_dois_casos.py` | 6 tests |
+| `README.md` | overview and commands |
+| `PLAYBOOK.md` | this manual |
+| `dois_casos.py` | the program |
+| `exemplos/acoes.json` | 11 ideas we scored |
+| `FONTES.md` | the 4 claims we checked, with links and dates |
+| `tests/test_dois_casos.py` | 7 tests |
 
 ## Step 1: Create the folder
 
-Who does it? 🧠 You
+Who does it: 🧠 you
 
 ```bash
 mkdir -p vale-nos-dois-casos/tests vale-nos-dois-casos/exemplos
@@ -36,13 +36,13 @@ cd vale-nos-dois-casos
 git init
 ```
 
-Run `ls` and check that the folders you created appear.
+Check with `ls` → you should see the folders you created.
 
 ## Step 2: Create the example file
 
-Who does it? 🧠 You
+Who does it: 🧠 you
 
-Copy this into `exemplos/acoes.json`.
+Put this in `exemplos/acoes.json`:
 
 ```json
 [
@@ -50,6 +50,7 @@ Copy this into `exemplos/acoes.json`.
  {"nome": "Combinar com a família uma palavra de segurança e um ponto de encontro", "se_acontece": 3, "se_nao_acontece": 1, "custo": 0, "da_para_desfazer": true},
  {"nome": "Imprimir os contatos e documentos importantes", "se_acontece": 2, "se_nao_acontece": 1, "custo": 0, "da_para_desfazer": true},
  {"nome": "Ter mais de um jeito de pagar", "se_acontece": 3, "se_nao_acontece": 2, "custo": 1, "da_para_desfazer": true},
+ {"nome": "Guardar uma quantia pequena em dinheiro trocado", "se_acontece": 2, "se_nao_acontece": 1, "custo": 1, "da_para_desfazer": true},
  {"nome": "Guardar água e comida para 72 horas", "se_acontece": 3, "se_nao_acontece": 1, "custo": 1, "da_para_desfazer": true},
  {"nome": "Montar uma reserva de emergência", "se_acontece": 3, "se_nao_acontece": 3, "custo": 3, "da_para_desfazer": true},
  {"nome": "Comprar um gerador", "se_acontece": 2, "se_nao_acontece": 0, "custo": 3, "da_para_desfazer": true},
@@ -59,46 +60,46 @@ Copy this into `exemplos/acoes.json`.
 ]
 ```
 
-Run `ls exemplos` and check that acoes.json appears.
+Check with `ls exemplos` → you should see acoes.json.
 
 ## Step 3: Create the program
 
-Who does it? 🤖 Claude Code or Codex
+Who does it: 🤖 Claude Code or Codex
 
-Paste this prompt.
+Paste this prompt:
 
 ```
-Create dois_casos.py in pure Python. It reads a JSON file with a list of actions. Each action has nome, se_acontece, se_nao_acontece, custo, and da_para_desfazer. The two benefit scores and custo are integers from 0 to 3, and da_para_desfazer is true or false. Reject any score outside the range and show a clear error message. If se_nao_acontece > 0 and custo is at most 1, put the action in “Faça agora” (Do it now). If se_nao_acontece > 0 and the cost is higher, use “Planeje” (Plan for it). If both benefit scores are zero, use “Tire da lista” (Remove it from the list). If the action only helps when the event happens, can be undone, and costs at most 2, use “Espere o sinal” (Wait for the signal). Put everything else in “Não faça por medo” (Don’t do it out of fear). Sort by the sum of the two benefit scores minus the cost.
+Create dois_casos.py in plain Python. It reads a JSON file with a list of actions. Each action has the fields nome, se_acontece, se_nao_acontece, custo, and da_para_desfazer. The se_acontece, se_nao_acontece, and custo fields are integers from 0 to 3, and da_para_desfazer is true or false. Reject any score outside the range and show a clear message. Apply these rules in order. If se_acontece is 0, remove the action from the list. If both benefit scores are greater than 0 and the cost is 1 or less, put it in “Faça agora” (Do it now). If both benefit scores are greater than 0 and the cost is higher, put it in “Planeje” (Plan it). If the action only helps if the event happens, can be undone, and costs 2 or less, put it in “Espere o sinal” (Wait for the signal). Put everything else in “Não faça por medo” (Don’t do it out of fear). Sort by the sum of the benefit scores minus the cost.
 ```
 
-The finished version is in [`dois_casos.py`](dois_casos.py). Compare it with yours.
+You can find the finished version in [`dois_casos.py`](dois_casos.py). Compare it with yours.
 
-Run `python3 dois_casos.py --help` and check that it shows the program’s help.
+Check with `python3 dois_casos.py --help` → you should see the program’s help text.
 
 ## Step 4: Create the tests
 
-Who does it? 🤖 Claude Code or Codex
+Who does it: 🤖 Claude Code or Codex
 
-Copy [`tests/test_dois_casos.py`](tests/test_dois_casos.py) from the repository into the `tests` folder. There are 6 tests. If your program uses different function names, ask the AI to make the program match the tests.
+Copy [`tests/test_dois_casos.py`](tests/test_dois_casos.py) from the repository to the `tests` folder. There are 7 tests. If your program uses different function names, ask the AI to update the program and keep the tests as they are.
 
-Run `python3 -m unittest discover -s tests` and check that it ends with `OK`.
+Check with `python3 -m unittest discover -s tests` → the output should end with `OK`.
 
 ## Step 5: Run the program
 
-Who does it? ⚙️ The program
+Who does it: ⚙️ the program
 
-Run `python3 dois_casos.py exemplos/acoes.json` and check that “Sacar todo o dinheiro do banco” (Withdraw all your money from the bank) appears under “Não faça por medo” (Don’t do it out of fear).
+Check with `python3 dois_casos.py exemplos/acoes.json` → “Sacar todo o dinheiro do banco” (Withdraw all your money from the bank) should appear under “Não faça por medo” (Don’t do it out of fear).
 
 ## Scheduling
 
-You can run the program whenever you want to make a decision.
+Run the program whenever you need to make a decision. There’s no schedule to set up.
 
 ## Troubleshooting
 
-- **`tem de ser 0, 1, 2 ou 3`** (must be 0, 1, 2, or 3). The score is in quotes or outside the allowed range. Enter just the number.
-- **`da_para_desfazer tem de ser true ou false`** (da_para_desfazer must be true or false). In JSON, write `true` in English and without quotes.
+- **`tem de ser 0, 1, 2 ou 3` (must be 0, 1, 2, or 3):** The score is in quotes or outside the range. Enter just the number.
+- **`da_para_desfazer tem de ser true ou false` (da_para_desfazer must be true or false):** In JSON, write `true` in English without quotes.
 
 ## Next steps
 
-- Try a different prediction about your job, the weather, or how the company is doing.
+- Try a different forecast about your job, the weather, or how your company is doing.
 - Change the criteria in the `grupo` function and update the tests to match.

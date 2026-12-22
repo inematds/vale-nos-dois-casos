@@ -22,9 +22,9 @@ previsão → fonte conferida → ideias com notas → régua única → grupos 
 | `README.md` | apresentação e comandos |
 | `PLAYBOOK.md` | este manual |
 | `dois_casos.py` | o programa |
-| `exemplos/acoes.json` | 10 ideias com notas nossas |
+| `exemplos/acoes.json` | 11 ideias com notas nossas |
 | `FONTES.md` | as 4 afirmações conferidas, com link e data |
-| `tests/test_dois_casos.py` | 6 testes |
+| `tests/test_dois_casos.py` | 7 testes |
 
 ## Passo 1: Criar a pasta
 
@@ -50,6 +50,7 @@ Conteúdo de `exemplos/acoes.json`:
  {"nome": "Combinar com a família uma palavra de segurança e um ponto de encontro", "se_acontece": 3, "se_nao_acontece": 1, "custo": 0, "da_para_desfazer": true},
  {"nome": "Imprimir os contatos e documentos importantes", "se_acontece": 2, "se_nao_acontece": 1, "custo": 0, "da_para_desfazer": true},
  {"nome": "Ter mais de um jeito de pagar", "se_acontece": 3, "se_nao_acontece": 2, "custo": 1, "da_para_desfazer": true},
+ {"nome": "Guardar uma quantia pequena em dinheiro trocado", "se_acontece": 2, "se_nao_acontece": 1, "custo": 1, "da_para_desfazer": true},
  {"nome": "Guardar água e comida para 72 horas", "se_acontece": 3, "se_nao_acontece": 1, "custo": 1, "da_para_desfazer": true},
  {"nome": "Montar uma reserva de emergência", "se_acontece": 3, "se_nao_acontece": 3, "custo": 3, "da_para_desfazer": true},
  {"nome": "Comprar um gerador", "se_acontece": 2, "se_nao_acontece": 0, "custo": 3, "da_para_desfazer": true},
@@ -68,7 +69,7 @@ Quem faz: 🤖 Claude Code ou Codex
 Cole este pedido:
 
 ```
-Crie dois_casos.py, em Python puro. Ele lê um JSON com uma lista de ações: nome, se_acontece, se_nao_acontece e custo (inteiros de 0 a 3) e da_para_desfazer (true ou false). Recuse nota fora da faixa, com mensagem clara. Grupos: se_nao_acontece > 0 com custo até 1 = faça agora; com custo maior = planeje; os dois zerados = tire da lista; se só ajuda se acontecer, dá para desfazer e custa até 2 = espere o sinal; o resto = não faça por medo. Ordene pela soma das ajudas menos o custo.
+Crie dois_casos.py, em Python puro. Ele lê um JSON com uma lista de ações: nome, se_acontece, se_nao_acontece e custo (inteiros de 0 a 3) e da_para_desfazer (true ou false). Recuse nota fora da faixa, com mensagem clara. Grupos, nesta ordem: se_acontece igual a 0 = tire da lista; as duas ajudas maiores que 0 e custo até 1 = faça agora; as duas maiores que 0 e custo maior = planeje; se só ajuda se acontecer, dá para desfazer e custa até 2 = espere o sinal; o resto = não faça por medo. Ordene pela soma das ajudas menos o custo.
 ```
 
 A versão pronta está em [`dois_casos.py`](dois_casos.py). Compare com a sua.
@@ -79,7 +80,7 @@ Conferência: `python3 dois_casos.py --help` → mostra a ajuda do programa.
 
 Quem faz: 🤖 Claude Code ou Codex
 
-Copie [`tests/test_dois_casos.py`](tests/test_dois_casos.py) do repositório para a pasta `tests`. São 6 testes. Se o seu programa usa outros nomes de função, peça à IA para ajustar o programa, não os testes.
+Copie [`tests/test_dois_casos.py`](tests/test_dois_casos.py) do repositório para a pasta `tests`. São 7 testes. Se o seu programa usa outros nomes de função, peça à IA para ajustar o programa, não os testes.
 
 Conferência: `python3 -m unittest discover -s tests` → termina em `OK`.
 

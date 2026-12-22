@@ -11,8 +11,11 @@ class T(unittest.TestCase):
             self.assertEqual(d.grupo(acao), g, acao)
     def test_exemplo_cobre_todos_os_grupos(self):
         r = d.separar(json.loads((R/"exemplos/acoes.json").read_text()))
-        self.assertTrue(all(r.values())); self.assertEqual(sum(map(len, r.values())), 10)
+        self.assertTrue(all(r.values())); self.assertEqual(sum(map(len, r.values())), 11)
         self.assertIn("Sacar todo o dinheiro do banco", r["nao-faca"])
+        self.assertIn("Guardar uma quantia pequena em dinheiro trocado", r["faca-agora"])
+    def test_so_ajuda_se_nao_acontecer_nao_e_faca_agora(self):
+        for c in range(4): self.assertEqual(d.grupo(a(0,1,c)), "tire-da-lista")
     def test_ordem(self):
         self.assertEqual(d.separar([a(1,1,1,nome="b"), a(3,3,0,nome="z")])["faca-agora"], ["z","b"])
     def test_recusa_nota_errada(self):
