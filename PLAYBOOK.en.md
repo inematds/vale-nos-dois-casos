@@ -7,7 +7,7 @@ From an empty folder to a working kit.
 A program that uses the same criteria for every preparedness idea and sorts out what’s worth doing and what’s driven by fear.
 
 ```
-previsão → fonte conferida → ideias com notas → régua única → grupos em ordem
+prediction → verified source → scored ideas → one rule for all → groups in order
 ```
 
 ## Before you start
@@ -19,11 +19,11 @@ previsão → fonte conferida → ideias com notas → régua única → grupos 
 
 | File | What it’s for |
 |---|---|
-| `README.md` | overview and commands |
-| `PLAYBOOK.md` | this manual |
+| `README.en.md` | overview and commands |
+| `PLAYBOOK.en.md` | this manual |
 | `dois_casos.py` | the program |
 | `exemplos/acoes.json` | 11 ideas we scored |
-| `FONTES.md` | the 4 claims we checked, with links and dates |
+| `FONTES.en.md` | the 4 claims we checked, with links and dates |
 | `tests/test_dois_casos.py` | 7 tests |
 
 ## Step 1: Create the folder
@@ -69,7 +69,7 @@ Who does it: 🤖 Claude Code or Codex
 Paste this prompt:
 
 ```
-Create dois_casos.py in plain Python. It reads a JSON file with a list of actions. Each action has the fields nome, se_acontece, se_nao_acontece, custo, and da_para_desfazer. The se_acontece, se_nao_acontece, and custo fields are integers from 0 to 3, and da_para_desfazer is true or false. Reject any score outside the range and show a clear message. Apply these rules in order. If se_acontece is 0, remove the action from the list. If both benefit scores are greater than 0 and the cost is 1 or less, put it in “Faça agora” (Do it now). If both benefit scores are greater than 0 and the cost is higher, put it in “Planeje” (Plan it). If the action only helps if the event happens, can be undone, and costs 2 or less, put it in “Espere o sinal” (Wait for the signal). Put everything else in “Não faça por medo” (Don’t do it out of fear). Sort by the sum of the benefit scores minus the cost.
+Create dois_casos.py in plain Python. It reads a JSON file with a list of actions. Each action has the fields nome, se_acontece, se_nao_acontece, custo, and da_para_desfazer. The se_acontece, se_nao_acontece, and custo fields are integers from 0 to 3, and da_para_desfazer is true or false. Reject any score outside the range and show a clear message. Apply these rules in order. If se_acontece is 0, put it in “Tire da lista” (Take it off the list). If both benefit scores are greater than 0 and the cost is 1 or less, put it in “Faça agora” (Do it now). If both benefit scores are greater than 0 and the cost is higher, put it in “Planeje” (Plan it). If the action only helps if the event happens, can be undone, and costs 2 or less, put it in “Espere o sinal” (Wait for the signal). Put everything else in “Não faça por medo” (Don’t do it out of fear). Sort by the sum of the benefit scores minus the cost.
 ```
 
 You can find the finished version in [`dois_casos.py`](dois_casos.py). Compare it with yours.

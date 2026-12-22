@@ -7,7 +7,7 @@ De una carpeta vacía al kit en funcionamiento.
 Un programa que aplica el mismo criterio a todas las ideas de preparación y separa lo que vale la pena hacer de lo que harías solo por miedo.
 
 ```
-previsão → fonte conferida → ideias com notas → régua única → grupos em ordem
+predicción → fuente verificada → ideas con puntaje → una sola regla → grupos en orden
 ```
 
 ## Antes de empezar
@@ -19,11 +19,11 @@ previsão → fonte conferida → ideias com notas → régua única → grupos 
 
 | Archivo | Para qué sirve |
 |---|---|
-| `README.md` | presentación y comandos |
-| `PLAYBOOK.md` | este manual |
+| `README.es.md` | presentación y comandos |
+| `PLAYBOOK.es.md` | este manual |
 | `dois_casos.py` | el programa |
 | `exemplos/acoes.json` | 11 ideas con los puntajes que les dimos |
-| `FONTES.md` | las 4 afirmaciones verificadas, con enlace y fecha |
+| `FONTES.es.md` | las 4 afirmaciones verificadas, con enlace y fecha |
 | `tests/test_dois_casos.py` | 7 pruebas |
 
 ## Paso 1: Crear la carpeta

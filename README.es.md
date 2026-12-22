@@ -19,7 +19,7 @@ Para construirlo desde cero, consulta [PLAYBOOK.es.md](PLAYBOOK.es.md).
 Abre Claude Code o Codex y pega lo siguiente.
 
 ```
-Lee el repositorio https://github.com/inematds/vale-nos-dois-casos (el README, FONTES.md y dois_casos.py). Explícame con palabras sencillas cómo el programa separa las ideas. No instales ni cambies nada hasta que te dé permiso. Después, pregúntame qué predicción me preocupa y ayúdame a distinguir qué partes son hechos, relatos u opiniones. Indica siempre la fuente y la fecha. Si no encuentras una fuente, dímelo. Luego pregúntame qué estoy pensando hacer y pídeme que califique cada idea del 0 al 3 según cuánto ayuda si se cumple la predicción, cuánto ayuda si no se cumple y cuánto cuesta. Pregúntame también si se puede deshacer. No pongas las calificaciones por mí. Ejecuta el programa y muéstrame los grupos. No me recomiendes inversiones ni me asustes.
+Lee el repositorio https://github.com/inematds/vale-nos-dois-casos (el README, FONTES.es.md y dois_casos.py). Explícame con palabras sencillas cómo el programa separa las ideas. No instales ni cambies nada hasta que te dé permiso. Después, pregúntame qué predicción me preocupa y ayúdame a distinguir qué partes son hechos, relatos u opiniones. Indica siempre la fuente y la fecha. Si no encuentras una fuente, dímelo. Luego pregúntame qué estoy pensando hacer y pídeme que califique cada idea del 0 al 3 según cuánto ayuda si se cumple la predicción, cuánto ayuda si no se cumple y cuánto cuesta. Pregúntame también si se puede deshacer. No pongas las calificaciones por mí. Ejecuta el programa y muéstrame los grupos. No me recomiendes inversiones ni me asustes.
 ```
 
 **¿No tienes Claude Code ni Codex?** Pueden requerir una suscripción. La [guía](https://inematds.github.io/vale-nos-dois-casos/guia/es/) tiene un formulario para probar tus ideas en la misma página, gratis y sin instalar nada.
@@ -57,7 +57,7 @@ El código de salida 0 indica que los grupos están listos. El código de salida
 |---|---|
 | `dois_casos.py` | el programa |
 | `exemplos/acoes.json` | 11 ideas con nuestras calificaciones |
-| `FONTES.md` | las 4 afirmaciones verificadas, con enlace y fecha |
+| `FONTES.es.md` | las 4 afirmaciones verificadas, con enlace y fecha |
 | `tests/test_dois_casos.py` | 7 pruebas |
 
 ### Cómo decide el programa
