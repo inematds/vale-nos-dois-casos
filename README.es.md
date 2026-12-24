@@ -25,6 +25,21 @@ Lee el repositorio https://github.com/inematds/vale-nos-dois-casos (el README, F
 **¿No tienes Claude Code ni Codex?** Pueden requerir una suscripción. La [guía](https://inematds.github.io/vale-nos-dois-casos/guia/es/) tiene un formulario para probar tus ideas en la misma página, gratis y sin instalar nada.
 **¿Dónde lo descargas?** No hay instalador. El repositorio está en https://github.com/inematds/vale-nos-dois-casos.
 
+## Qué incluye el kit
+
+Este kit te ayuda a decidir con calma ante una predicción que asusta y a empezar por lo que vale la pena aunque no pase nada. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Programa que agrupa las ideas](dois_casos.py)**: lee tus puntajes, aplica la misma regla a todas las ideas y muestra la lista en hasta cinco grupos, en orden.
+- **[Lista de ejemplo con 11 ideas](exemplos/acoes.json)**: trae ideas que ya tienen puntajes, desde la contraseña repetida hasta el generador, para que las copies y las cambies por las tuyas.
+- **[Cuatro noticias verificadas](FONTES.es.md)**: muestra lo que circula, lo que dice la fuente y una etiqueta: confirmado o a medias. Incluye los enlaces.
+
+**Qué más incluye**
+
+- **[Playbook para construirlo desde cero](PLAYBOOK.es.md)**: enseña a armar el kit en cinco pasos, con una instrucción lista para la IA y una verificación en cada paso.
+- **[Siete pruebas automáticas](tests/test_dois_casos.py)**: comprueba que el programa separe bien los grupos, mantenga el orden y rechace un puntaje incorrecto o una lista vacía.
+
 ---
 
 ## Instalación técnica

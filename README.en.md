@@ -25,6 +25,21 @@ Read the repository at https://github.com/inematds/vale-nos-dois-casos (README.e
 **Don’t have Claude Code or Codex?** They may require a subscription. The [guide](https://inematds.github.io/vale-nos-dois-casos/guia/en/) has a worksheet you can use right on the page to test your ideas for free, with no installation.
 **Where can you download it?** There is no installer. The repository is at https://github.com/inematds/vale-nos-dois-casos.
 
+## What’s in the kit
+
+This kit helps you stay calm and decide what to do when you hear a scary prediction, starting with the steps that are worth taking even if nothing happens. Here’s what you get:
+
+**The main pieces**
+
+- **[Program that sorts your ideas](dois_casos.py)**: reads your scores, applies the same rule to every idea, and shows the list in up to five groups, in order.
+- **[Sample list with 11 ideas](exemplos/acoes.json)**: comes with ideas that are already scored, from the reused password to the generator, so you can copy them and replace them with yours.
+- **[Four news stories that have been checked](FONTES.en.md)**: shows what's going around, what the source says, and a label: confirmed or half true. It includes the links.
+
+**What else is included**
+
+- **[Playbook for building it from scratch](PLAYBOOK.en.md)**: teaches you to build the kit in five steps, with a ready-made prompt for the AI and a check at each step.
+- **[Seven automated tests](tests/test_dois_casos.py)**: checks that the program sorts the groups correctly, keeps the order, and rejects a wrong score or an empty list.
+
 ---
 
 ## Technical setup
