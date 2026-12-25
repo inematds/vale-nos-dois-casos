@@ -25,6 +25,13 @@ Leia o repositório https://github.com/inematds/vale-nos-dois-casos (o README, o
 **Não tem o Claude Code nem o Codex?** Eles podem exigir assinatura. O [guia](https://inematds.github.io/vale-nos-dois-casos/guia/) tem uma ficha para testar as suas ideias na própria página, grátis e sem instalar nada.
 **Onde baixar?** Não há instalador. O repositório é https://github.com/inematds/vale-nos-dois-casos.
 
+## Quanto custa
+
+O guia, o kit e a ficha do guia são grátis. O programa roda no seu computador, sem conta e sem cobrança por uso. Só paga quem quiser ajuda do Claude Code ou do Codex, que podem exigir assinatura: confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Lê o kit, explica, ajuda a conferir a previsão, pergunta as suas notas e roda o programa. A conversa gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O programa em Python e a ficha do guia separam as ideias em grupos. Não chamam IA e não gastam nada.
+
 ## O que vem no kit
 
 Este kit serve para você decidir com calma diante de uma previsão assustadora e começar pelo que vale a pena mesmo se nada acontecer. Para isso, você recebe:

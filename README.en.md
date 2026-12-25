@@ -25,6 +25,13 @@ Read the repository at https://github.com/inematds/vale-nos-dois-casos (README.e
 **Don’t have Claude Code or Codex?** They may require a subscription. The [guide](https://inematds.github.io/vale-nos-dois-casos/guia/en/) has a worksheet you can use right on the page to test your ideas for free, with no installation.
 **Where can you download it?** There is no installer. The repository is at https://github.com/inematds/vale-nos-dois-casos.
 
+## How much it costs
+
+The guide, the kit, and the worksheet on the guide page are free. The program runs on your computer, with no account and no usage fees. You pay only if you want help from Claude Code or Codex, which may require a paid subscription: check the price on the official website.
+
+- **🧠 AI:** Optional. It reads the kit, explains it, helps you check the prediction, asks for your scores, and runs the program. The conversation counts toward your plan’s usage limit.
+- **⚙️ Software, no AI:** The Python program and the worksheet on the guide page sort your ideas into groups. They don’t call any AI and don’t cost anything.
+
 ## What’s in the kit
 
 This kit helps you stay calm and decide what to do when you hear a scary prediction, starting with the steps that are worth taking even if nothing happens. Here’s what you get:
